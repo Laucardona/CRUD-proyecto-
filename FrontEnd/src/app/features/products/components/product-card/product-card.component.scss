@@ -1,0 +1,46 @@
+.card {
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 4px 10px rgba(0,0,0,.05);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: #64748b;
+}
+
+.card button {
+  background: #ef4444;
+  color: white;
+
+  border: none;
+
+  padding: 10px 15px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #dc2626;
+}

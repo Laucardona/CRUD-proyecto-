@@ -1,0 +1,50 @@
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th{
+  background:#6366f1;
+  color:white;
+  padding:12px;
+}
+
+td{
+  padding:12px;
+  border-bottom:1px solid #eee;
+}
+
+tr:hover{
+  background:#f8fafc;
+}
+
+.btn-edit{
+  background:#10b981;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  margin-right:5px;
+}
+
+.btn-delete{
+  background:#ef4444;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+}
+
+.activo{
+  background:#dcfce7;
+  color:#166534;
+  padding:5px 10px;
+  border-radius:20px;
+}
+
+.inactivo{
+  background:#fee2e2;
+  color:#991b1b;
+  padding:5px 10px;
+  border-radius:20px;
+}

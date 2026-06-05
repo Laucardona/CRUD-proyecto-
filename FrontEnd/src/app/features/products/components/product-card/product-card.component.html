@@ -1,0 +1,17 @@
+<div class="card">
+
+  <h3>{{ product.nombre }}</h3>
+
+  <p>{{ product.descripcion }}</p>
+
+  <p>
+    Precio:
+    {{ product.precio | currency:'COP':'symbol':'1.2-2' }}
+  </p>
+
+  <p>
+    Cantidad:
+    {{ product.cantidad }}
+  </p>
+
+</div>

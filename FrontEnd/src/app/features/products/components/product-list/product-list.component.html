@@ -1,0 +1,78 @@
+<h2>Productos</h2>
+
+<div *ngIf="products.length === 0" class="empty">
+
+  <h3>No hay productos registrados</h3>
+
+  <p>
+    Agrega un producto desde el formulario.
+  </p>
+
+</div>
+
+<table *ngIf="products.length > 0">
+
+  <thead>
+
+    <tr>
+
+      <th>ID</th>
+      <th>Código</th>
+      <th>Nombre</th>
+      <th>Descripción</th>
+      <th>Precio</th>
+      <th>Cantidad</th>
+      <th>Estado</th>
+      <th>Acciones</th>
+
+    </tr>
+
+  </thead>
+
+  <tbody>
+
+    <tr *ngFor="let product of products">
+
+      <td>{{ product.id }}</td>
+
+      <td>{{ product.codigo }}</td>
+
+      <td>{{ product.nombre }}</td>
+
+      <td>{{ product.descripcion }}</td>
+
+     <td>
+  ${{ product.precio | number : '1.2-2' }}
+</td>
+
+      <td>{{ product.cantidad }}</td>
+
+      <td>
+
+        <span [class.activo]="product.estado === 'Activo'" [class.inactivo]="product.estado === 'Inactivo'">
+
+          {{ product.estado }}
+
+        </span>
+
+      </td>
+
+      <td>
+
+        <button class="btn-edit" (click)="editarProducto(product)">
+
+          Editar
+
+        </button>
+
+        <button class="btn-delete" (click)="deleteProduct(product.id!)">
+          Eliminar
+        </button>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+
+</table>
